@@ -1,0 +1,147 @@
+/* General website styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f5f9;
+  color: #333333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Website header */
+header {
+  background-color: #12345a;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+/* Navigation menu */
+nav {
+  background-color: #1c5485;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* Navigation links */
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Hover effect */
+nav a:hover {
+  color: #ffd700;
+}
+
+/* Main content */
+main {
+  padding: 20px;
+}
+
+/* Sections and articles */
+section,
+article {
+  background-color: white;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 900px;
+}
+
+/* Heading colours */
+h2,
+h3 {
+  color: #12345a;
+}
+
+/* Square bullet points */
+ul {
+  list-style-type: square;
+}
+
+/* Footer */
+footer {
+  background-color: #12345a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+/* Timetable styling */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: white;
+}
+
+caption {
+  font-size: 20px;
+  font-weight: bold;
+  padding: 15px;
+}
+
+th,
+td {
+  border: 1px solid #333333;
+  padding: 12px;
+  text-align: left;
+}
+
+/* Table heading */
+th {
+  background-color: #12345a;
+  color: white;
+  font-weight: bold;
+}
+
+/* Alternating row colours */
+tbody tr:nth-child(even) {
+  background-color: #e6eef7;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: white;
+}
+
+/* Help Desk form styling */
+
+form {
+  max-width: 600px;
+  margin: auto;
+}
+
+input,
+select,
+textarea {
+  padding: 10px;
+  margin-top: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+button {
+  background-color: #12345a;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1c5485;
+}
